@@ -1,0 +1,17 @@
+# Flota de ejemplo. Campos separados por ; y comentarios con #
+# COCHE_COMBUSTIBLE;matricula;velocidadMaxima;plazas;capacidadDeposito;codigoCombustible
+# COCHE_ELECTRICO;matricula;velocidadMaxima;plazas;capacidadBateriaKwh
+# COCHE_HIBRIDO;matricula;velocidadMaxima;plazas;capacidadDeposito;codigoCombustible;capacidadBateriaKwh
+# AERONAVE;matricula;velocidadMaxima;pasajeros;nombre;capacidadDeposito;codigoCombustible
+COCHE_COMBUSTIBLE;1234BCD;180;5;55;G
+COCHE_COMBUSTIBLE;2468FGH;165;5;60;D
+COCHE_ELECTRICO;5678JKL;160;5;58
+COCHE_ELECTRICO;1357MNP;150;4;40
+COCHE_HIBRIDO;9012RST;175;5;45;G;13
+COCHE_HIBRIDO;3690VWX;170;5;40;G;9
+AERONAVE;3344YZB;320;4;Avioneta escuela;190;Q
+AERONAVE;7788CDF;410;6;Taxi aereo;340;Q
+# La línea siguiente está mal a propósito: la matrícula no cumple el formato
+COCHE_COMBUSTIBLE;AAAA111;180;5;55;G
+# Y esta tiene un número donde no toca
+COCHE_ELECTRICO;4455GHJ;ciento sesenta;5;58
