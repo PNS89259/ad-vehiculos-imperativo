@@ -1,0 +1,9 @@
+### Añadido 2026-12-18 ###
+out/
+target/
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.DS_Store
+*.class
+desktop.ini
