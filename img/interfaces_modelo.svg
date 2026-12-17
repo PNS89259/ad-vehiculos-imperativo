@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" font-family="Segoe UI, Segoe, Tahoma, Geneva, Verdana, sans-serif">
+<defs>
+<marker id="ifz-hereda" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#2e5597" stroke-width="1.3"/></marker>
+<marker id="ifz-implementa" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#2e7d32" stroke-width="1.3"/></marker>
+<marker id="ifz-composicion" viewBox="0 0 14 9" refX="0" refY="4.5" markerWidth="12" markerHeight="8" orient="auto"><path d="M 0 4.5 L 7 0 L 14 4.5 L 7 9 z" fill="#8a6100" stroke="#8a6100" stroke-width="1"/></marker>
+<marker id="ifz-agregacion" viewBox="0 0 14 9" refX="0" refY="4.5" markerWidth="12" markerHeight="8" orient="auto"><path d="M 0 4.5 L 7 0 L 14 4.5 L 7 9 z" fill="#ffffff" stroke="#2e7d32" stroke-width="1.3"/></marker>
+</defs>
+<rect width="720" height="410" fill="#ffffff"/>
+<text x="360" y="26" text-anchor="middle" font-size="17" fill="#1f3864">Las cuatro interfaces y quién las implementa</text>
+<rect x="18" y="46" width="166" height="140" rx="5" fill="#f2f9f3" stroke="#7fae86" stroke-width="1.4"/>
+<text x="101.0" y="59" text-anchor="middle" font-size="9" font-style="italic" fill="#777777">&#171;interfaz&#187;</text>
+<text x="101.0" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">Acelerable</text>
+<line x1="18" y1="80" x2="184" y2="80" stroke="#7fae86" stroke-width="1"/>
+<text x="27" y="92" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#8a6100">INCREMENTO_POR_DEFECTO</text>
+<text x="27" y="106" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">acelerar(incremento)</text>
+<text x="27" y="120" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">frenar(decremento)</text>
+<text x="27" y="134" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">detener()</text>
+<rect x="202" y="46" width="166" height="140" rx="5" fill="#f2f9f3" stroke="#7fae86" stroke-width="1.4"/>
+<text x="285.0" y="59" text-anchor="middle" font-size="9" font-style="italic" fill="#777777">&#171;interfaz&#187;</text>
+<text x="285.0" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">Volable</text>
+<line x1="202" y1="80" x2="368" y2="80" stroke="#7fae86" stroke-width="1"/>
+<text x="211" y="92" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#8a6100">ALTURA_MINIMA_CRUCERO</text>
+<text x="211" y="106" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">despegar()</text>
+<text x="211" y="120" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">aterrizar()</text>
+<text x="211" y="134" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">ganarAltura(metros)</text>
+<text x="211" y="148" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">perderAltura(metros)</text>
+<text x="211" y="162" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">estaVolando()</text>
+<text x="211" y="176" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">getAlturaVuelo()</text>
+<rect x="370" y="46" width="166" height="140" rx="5" fill="#f2f9f3" stroke="#7fae86" stroke-width="1.4"/>
+<text x="453.0" y="59" text-anchor="middle" font-size="9" font-style="italic" fill="#777777">&#171;interfaz&#187;</text>
+<text x="453.0" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">Repostable</text>
+<line x1="370" y1="80" x2="536" y2="80" stroke="#7fae86" stroke-width="1"/>
+<text x="379" y="92" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">repostar(litros, tipo)</text>
+<text x="379" y="106" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">litrosDisponibles()</text>
+<text x="379" y="120" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">capacidadDeposito()</text>
+<text x="379" y="134" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">getTipoCombustible()</text>
+<rect x="536" y="46" width="166" height="140" rx="5" fill="#f2f9f3" stroke="#7fae86" stroke-width="1.4"/>
+<text x="619.0" y="59" text-anchor="middle" font-size="9" font-style="italic" fill="#777777">&#171;interfaz&#187;</text>
+<text x="619.0" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">Electrico</text>
+<line x1="536" y1="80" x2="702" y2="80" stroke="#7fae86" stroke-width="1"/>
+<text x="545" y="92" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">cargarBateria(kWh)</text>
+<text x="545" y="106" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">totalCargaBateria()</text>
+<text x="545" y="120" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#333333">porcentajeCarga()</text>
+<rect x="18" y="258" width="116" height="44" rx="5" fill="#f4f7fc" stroke="#8aa4cc" stroke-width="1.4"/>
+<text x="76.0" y="284" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e5597">Coche</text>
+<text x="76.0" y="296" text-anchor="middle" font-size="9" font-style="italic" fill="#777777">abstracta</text>
+<rect x="146" y="258" width="116" height="44" rx="5" fill="#f4f7fc" stroke="#8aa4cc" stroke-width="1.4"/>
+<text x="204.0" y="285" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e5597">Aeronave</text>
+<rect x="274" y="258" width="146" height="44" rx="5" fill="#f4f7fc" stroke="#8aa4cc" stroke-width="1.4"/>
+<text x="347.0" y="285" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e5597">CocheCombustible</text>
+<rect x="432" y="258" width="130" height="44" rx="5" fill="#f4f7fc" stroke="#8aa4cc" stroke-width="1.4"/>
+<text x="497.0" y="285" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e5597">CocheHibrido</text>
+<rect x="574" y="258" width="128" height="44" rx="5" fill="#f4f7fc" stroke="#8aa4cc" stroke-width="1.4"/>
+<text x="638.0" y="285" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e5597">CocheElectrico</text>
+<path d="M 76.0 258 L 67.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 204.0 258 L 135.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 204.0 258 L 245.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 204.0 258 L 401.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 347.0 258 L 439.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 497.0 258 L 477.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 497.0 258 L 579.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<path d="M 638.0 258 L 649.0 187" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<line x1="18" y1="336" x2="702" y2="336" stroke="#b0b0b0" stroke-width="1"/>
+<path d="M 30 358 L 96 358" stroke="#2e7d32" stroke-width="1.4" fill="none" stroke-dasharray="6 4" marker-end="url(#ifz-implementa)"/>
+<text x="112" y="362" font-size="11.5" fill="#333333">l&#237;nea discontinua con tri&#225;ngulo hueco: <tspan font-family="Consolas, Menlo, monospace" font-size="11">implements</tspan> &#8212; la clase se compromete a escribir esos m&#233;todos</text>
+<text x="30" y="384" font-size="11.5" fill="#333333">Los m&#233;todos de <tspan font-family="Consolas, Menlo, monospace" font-size="11">Acelerable</tspan> los escribe <tspan font-family="Consolas, Menlo, monospace" font-size="11">Coche</tspan> una sola vez: sus tres hijas los heredan y no vuelven a implementarlos.</text>
+</svg>
